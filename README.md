@@ -1,6 +1,6 @@
- <h1 align="center">🚀✈️2026 机场排名（精选机场推荐）</h1>
+<h1 align="center">🚀✈️2026 机场排名（精选机场推荐）</h1>
       <br>
-      <table width="95%" height="1180" border="1" cellpadding="6">
+      <table width="95%" height="1100" border="1" cellpadding="6">
         <tbody>
           <tr>
             <td width="15%" height="57" align="center"><strong>机场名称</strong></td>
@@ -11,20 +11,23 @@
             <td align="center"><a href="https://kjxl.cc/kuailei" target="_blank">快雷GO</a><a href="https://nicecloud.co/register?aff=y8uM3QM3" target="_blank"></a></td>
             <td align="left">月付：20元/150GB<br>
 不限时：139元/300GB</td>
-            <td align="left">晚高峰 4K 高速机场，IEPL 家宽专线线路，奈飞 / Disney+ / GPT 全解锁。 <span style="color: #DE090D">85折优惠券：xiaolu555</span></td>
+            <td align="left">晚高峰 4K 高速机场，IEPL 家宽专线线路，奈飞 / Disney+ / GPT 全解锁。 <br>
+            <span style="color: #DE090D">85折优惠券：xiaolu555</span></td>
           </tr>
           <tr>
             <td align="center"><a href="https://kjxl.cc/jisucloud" target="_blank">极速Cloud</a></td>
             <td align="left">月付：30元/1000GB<br>
 季付：90元/1000GB</td>
-            <td align="left">4K高速老机场，解锁冷门国家和原生IP，GPT Nf Tk等流媒体全解锁。  <span style="color: #E00509">88折优惠券：lu88<br>
+            <td align="left">4K高速老机场，解锁冷门国家和原生IP，GPT Nf Tk等流媒体全解锁。<br>
+            <span style="color: #E00509">88折优惠券：lu88<br>
             </span></td>
           </tr>
           <tr>
             <td align="center"><a href="https://kjxl.cc/nice" target="_blank">Nice Cloud</a><a href="https://kjxl.cc/kuailei" target="_blank"></a></td>
             <td align="left">月付：22.99元/200GB<br>
 不限时：85元/200GB</td>
-            <td align="left">安全稳定4K速度，SS/SSR 机场，IEPL+ 中转线路，解锁奈飞等流媒体。  <span style="color: #E00509">88折优惠券：NICEXL88Z</span></td>
+            <td align="left">安全稳定4K速度，SS/SSR 机场，IEPL+ 中转线路，解锁奈飞等流媒体。<br>
+            <span style="color: #E00509">88折优惠券：NICEXL88Z</span></td>
           </tr>
           <tr>
             <td align="center"><a href="http://kjxl.cc/candytally" target="_blank">糖果云</a><a href="https://www.fightingly.org/api/v1/client/subscribe?token=108be51472ace2ba9a8d6f99bd85111c" target="_blank"></a></td>
@@ -50,7 +53,7 @@
             <td align="center"><a href="http://kjxl.cc/mojie" target="_blank">魔 戒</a></td>
             <td align="left">不限时：14.9元/130GB<br>
 不限时：42元/420GB</td>
-            <td align="left">全中转节点，晚高峰4K，解锁 奈飞、ChatGPT等</td>
+            <td align="left">不限时机场，全中转节点，晚高峰4K，解锁 奈飞、ChatGPT等</td>
           </tr>
           <tr>
             <td align="center"><a href="https://kjvm.github.io/naiu" target="_blank">NaiU_Net</a></td>
@@ -75,19 +78,22 @@
             <td align="center"><a href="https://kjxl.cc/yangfan" target="_blank">扬帆云</a></td>
             <td align="left">月付：19.99元/100GB<br>
             年付：191.88元</td>
-            <td align="left">实力 4K 高速机场，全中转节点，防封锁协议，解锁奈飞、ChatGPT等。年付7折优惠：xiaolu</td>
+            <td align="left">实力 4K 高速机场，全中转节点，防封锁协议，解锁奈飞、ChatGPT等。<strong><br>
+            </strong><span style="color: #D80105">年付7折优惠：xiaolu</span></td>
           </tr>
           <tr>
             <td align="center"><a href="https://kjxl.cc/dingdangyun" target="_blank" data-state="closed">叮当云</a></td>
             <td align="left">月付：15元/150GB<br>
 年付：150元/150GB</td>
-            <td align="left">4K全中转节点，不限客户端，解锁 Netflix、HBO、Max、GPT等AI流媒体。5折优惠码: dingdang001</td>
+            <td align="left">全中转节点，不限客户端，解锁 Netflix、HBO、Max 等流媒体账号。<br>
+            <span style="color: #D60407">5折优惠码: dingdang001</span></td>
           </tr>
           <tr>
             <td align="center"><a href="https://kjxl.cc/hx" target="_blank" data-state="closed">红杏云</a></td>
             <td align="left">月付：20元/200GB<br>
             季付：58元/200GB</td>
-            <td align="left">性价比机场， IEPL专线，赠送EMBY影视库。8折优惠:lu88</td>
+            <td align="left">性价比机场， IEPL专线，赠送EMBY影视库。<br>
+            <span style="color: #E00508">8折优惠:lu88</span></td>
           </tr>
           <tr>
             <td align="center"><a href="https://kjvm.github.io/xmr" target="_blank">XMRth</a></td>
@@ -102,17 +108,11 @@
             <td align="left">最具性价比的家宽机场，让你三元就能体验真正的纯正家宽 IP。解锁奈飞、Disney+ 流媒体和 ChatGPT</td>
           </tr>
           <tr>
-            <td align="center"><a href="https://kjxl.cc/mogu" target="_blank">磨 菇</a></td>
-            <td align="left">月付：18元/100GB<br>              
-              年付：216元<br></td>
-            <td align="left"><p>晚高峰 4K 机场，最新防封协议，不限制设备，20+全球高速节点，解锁奈飞、ChatGPT等。<span style="color: #DB080B">5折优惠码： mogu2026<br>
-            </span></p></td>
-          </tr>
-          <tr>
             <td align="center"><a href="https://kjxl.cc/shanshuiyun" target="_blank">山水云</a></td>
-            <td align="left">月付：12元/100GB<br>              
-              不限时：39.9元/128GB<br></td>
-            <td align="left"><p>4K高速机场，多地区专线支持，低倍率节点，解锁各类AI 流媒体等服务。8折优惠码：xiaolu168</td>
+            <td align="left">月付：12元/100GB<br>
+              不限时：39.9元/128GB</td>
+            <td align="left">4K高速机场，多地区专线支持，低倍率节点，解锁各类AI 流媒体等服务<br>
+            <span style="color: #DB080B">8折优惠：xiaolu168</span> <br></td>
           </tr>
           <tr>
             <td align="center"><a href="https://kjxl.cc/tagss" target="_blank">TAG</a></td>
